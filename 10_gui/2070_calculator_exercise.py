@@ -43,12 +43,14 @@ class GUIElements:
                          ("0", 3, 1),              ("/", 3, 3),
         ]
         for text, row, column in buttons:
-            tk.Button(self.input_frame,  text=text, width=2, command=lambda t=text: write_display_entry(self, t)).grid(row=row, column=column, padx=self.padx, pady=self.pady)
+            tk.Button(self.input_frame,  text=text, width=2, command=lambda
+            t=text: write_display_entry(self, t)).grid(row=row, column=column, padx=self.padx, pady=self.pady)
 
         self.button_AC = tk.Button(self.input_frame, text="AC", width=2, command=lambda: clear_display_entry(self))
         self.button_AC.grid(row=3, column=0, padx=self.padx, pady=self.pady)
         self.button_equals = tk.Button(self.input_frame, text="=", width=2, command=lambda: evaluate(self))
         self.button_equals.grid(row=3, column=2, padx=self.padx, pady=self.pady)
+
 
 
 def clear_display_entry(gui):
